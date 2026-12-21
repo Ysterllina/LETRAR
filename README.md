@@ -4,24 +4,3 @@ Projeto LETRAR — Sistema de apoio à alfabetização e ao acompanhamento das h
 ## Descrição dos diretórios
 
 <img width="329" height="567" alt="image" src="imagens/diretorios.png.png" />
-
-
-LETRAR/
-│
-├── documentos/
-│   ├── requisitos.pdf
-│   └── pedido_mudanca.pdf
-│
-├── prototipo/
-│   ├── versao_01/
-│   └── versao_02/
-│
-├── testes/
-│   └── casos_de_teste.pdf
-│
-└── evidencias/
-|   ├── trello_inicial.png
-|   └── trello_final.png
-|
-|___ imagens/
-    |__ diretorios.png
