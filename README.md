@@ -3,7 +3,7 @@ Projeto LETRAR — Sistema de apoio à alfabetização e ao acompanhamento das h
 
 ## Descrição dos diretórios
 
-<img width="329" height="567" alt="image" src="./imagens/diretorios.png" />
+<img width="329" height="567" alt="image" src="imagens/diretorios.png" />
 
 
 LETRAR/
